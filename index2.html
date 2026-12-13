@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biblioteca Digital - Inicio</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; line-height: 1.6; color: #222; background: #f5f7fa; }
+    header { background: #1f3b57; color: #fff; padding: 20px; text-align: center; }
+    nav { background: #2c5a85; text-align: center; padding: 10px; }
+    nav a { color: #fff; margin: 0 14px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+    .contenedor { display: flex; flex-wrap: wrap; gap: 20px; max-width: 1100px; margin: 20px auto; padding: 0 15px; }
+    main { flex: 3; min-width: 300px; }
+    aside { flex: 1; min-width: 220px; background: #fff3cd; padding: 15px; border-radius: 8px; align-self: flex-start; }
+    section, article { background: #fff; padding: 18px; margin-bottom: 20px; border-radius: 8px; }
+    img { max-width: 100%; height: auto; border-radius: 8px; }
+    iframe { max-width: 100%; }
+    footer { background: #1f3b57; color: #fff; text-align: center; padding: 15px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sistema de Gestión de Biblioteca Digital</h1>
+    <p>Plataforma para administrar libros, préstamos y usuarios de una biblioteca</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#quienes-somos">Quiénes Somos</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <div class="contenedor">
+    <main>
+
+      <section id="inicio">
+        <h2>Inicio</h2>
+        <p>Bienvenido al Sistema de Gestión de Biblioteca Digital, una aplicación web pensada para facilitar el trabajo de bibliotecarios y lectores. Aquí se puede consultar el catálogo, registrar préstamos y llevar el control de los usuarios de manera sencilla y ordenada.</p>
+      </section>
+
+      <section id="quienes-somos">
+        <h2>Quiénes Somos</h2>
+        <p>Somos un proyecto académico desarrollado por un estudiante de Tecnologías de la Información de la Universidad Estatal Amazónica. Nuestra idea nació al notar que muchas bibliotecas pequeñas todavía llevan el registro de libros y préstamos en cuadernos o en hojas de cálculo dispersas, lo que genera pérdidas de tiempo y errores. Por eso proponemos un sistema web que centraliza el inventario de libros, el historial de préstamos y los datos de cada usuario en un solo lugar. Buscamos que el sistema sea fácil de usar, rápido y accesible desde cualquier dispositivo con internet. Además, queremos fomentar el hábito de la lectura al permitir que las personas encuentren los títulos disponibles sin necesidad de visitar físicamente la biblioteca.</p>
+        <img src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='260' viewBox='0 0 600 260'%3E%3Crect width='600' height='260' fill='%23dbe8f5'/%3E%3Crect x='60' y='60' width='60' height='150' fill='%23c0392b'/%3E%3Crect x='125' y='80' width='50' height='130' fill='%23f39c12'/%3E%3Crect x='180' y='50' width='65' height='160' fill='%2327ae60'/%3E%3Crect x='250' y='90' width='55' height='120' fill='%232980b9'/%3E%3Crect x='310' y='70' width='60' height='140' fill='%238e44ad'/%3E%3Crect x='40' y='210' width='360' height='12' fill='%235d4037'/%3E%3Ctext x='420' y='120' font-family='Arial' font-size='26' font-weight='bold' fill='%231f3b57'%3EBiblioteca%3C/text%3E%3Ctext x='420' y='155' font-family='Arial' font-size='26' font-weight='bold' fill='%231f3b57'%3EDigital%3C/text%3E%3C/svg%3E" alt="Ilustración de libros en un estante de la biblioteca digital" width="600">
+      </section>
+
+      <section id="servicios">
+        <h2>Servicios</h2>
+        <article>
+          <h3>Lo que ofrece el sistema</h3>
+          <ul>
+            <li>Catálogo de libros con búsqueda por título, autor y categoría.</li>
+            <li>Registro y control de préstamos y devoluciones.</li>
+            <li>Gestión de usuarios y su historial de lectura.</li>
+            <li>Reportes de libros más solicitados.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Video de apoyo</h3>
+          <iframe width="560" height="315" src="https://www.youtube.com/embed/n_cqB0UQsSo" title="Video sobre bibliotecas digitales" frameborder="0" allowfullscreen></iframe>
+        </article>
+      </section>
+
+      <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Correo electrónico: <a href="mailto:jhilmar.perez2004@gmail.com">jhilmar.perez2004@gmail.com</a></p>
+        <p>Teléfono: <a href="tel:+593994239892">+593 99 423 9892</a></p>
+        <p>Dirección: Loja, Loja, Ecuador</p>
+        <p>
+          Redes sociales:
+          <a href="https://github.com/jhilmarperez2004-svg" target="_blank">GitHub</a>
+        </p>
+      </section>
+
+    </main>
+
+    <aside>
+      <h3>Información útil</h3>
+      <p><strong>Horario de atención:</strong><br>Lunes a viernes, 08:00 a 17:00.</p>
+      <p><strong>Promoción:</strong><br>Inscripción gratuita para estudiantes.</p>
+      <p><strong>Novedad:</strong><br>Nuevos títulos de tecnología cada mes.</p>
+    </aside>
+  </div>
+
+  <footer>
+    <p>Jitmar Jhoel Pérez Nankitiai | Desarrollo de Aplicaciones Web | 2026</p>
+  </footer>
+
+</body>
+</html>
